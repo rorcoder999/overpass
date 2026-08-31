@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "overpass"
+version = "0.1.0"
+description = "Satellite pass planner and link budget tool"
+requires-python = ">=3.11"
+dependencies = [
+    "sgp4>=2.23",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "requests>=2.31",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# skyfield is TEST-ONLY: it exists so the frame conversions are cross-checked
+# against an independent implementation rather than against themselves. It must
+# never be imported from overpass/ itself.
+test = ["pytest>=8.0", "skyfield>=1.48"]
+
+[tool.setuptools.packages.find]
+include = ["overpass*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::overpass.propagate.sgp4_wrapper.StaleElementsWarning"]

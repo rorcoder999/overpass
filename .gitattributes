@@ -1,0 +1,13 @@
+# Normalise source to LF in the repository; let checkouts use whatever the
+# platform prefers.
+* text=auto eol=lf
+
+# The reference data is fixed-column and byte-exact. The TLE parser reads
+# columns 69 and the Vallado expected-output file is compared literally, so
+# these must not be touched by end-of-line normalisation.
+tests/fixtures/*.tle    -text
+tests/fixtures/*.TLE    -text
+tests/fixtures/*.out    -text
+validation/*.txt        -text
+
+*.png binary

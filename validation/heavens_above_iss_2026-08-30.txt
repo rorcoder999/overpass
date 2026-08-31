@@ -1,0 +1,64 @@
+# Heavens-Above "ISS - All Passes", retrieved 2026-08-30 16:46 UTC.
+#
+#   https://heavens-above.com/PassSummary.aspx?satid=25544
+#       &lat=12.9716&lng=77.5946&loc=Test+Site&alt=920&tz=UCT
+#
+# Site:    Test Site, 12.9716 N, 77.5946 E, 920 m   (PLACEHOLDER -- not the
+#          club's real coordinates; re-run with those to make this meaningful
+#          for the actual station)
+# Period:  2026-08-30 00:00 to 2026-09-09 00:00 UTC
+# Cutoff:  10 degrees (Heavens-Above's fixed threshold for this page)
+# Orbit:   416 x 423 km, 51.6 deg, epoch 30 August -- the same day as
+#          tests/fixtures/iss_2026.tle, so the comparison is of the geometry
+#          rather than of two different element sets.
+#
+# Heavens-Above prints altitudes as whole degrees, so the elevation comparison
+# is quantised to +/- 0.5 deg by their side, not ours. Times are to the second.
+#
+# Columns: date  start_time start_alt start_az  peak_time peak_alt peak_az
+#                end_time end_alt end_az  pass_type
+2026-08-30  03:19:39 10 NW    03:22:56 56 SW    03:26:13 10 SSE   daylight
+2026-08-30  16:38:22 10 SW    16:41:34 42 NW    16:44:44 10 NNE   night
+2026-08-31  02:32:19 10 NNW   02:35:35 57 NE    02:38:53 10 SE    daylight
+2026-08-31  15:50:52 10 SSW   15:54:13 78 SE    15:57:32 10 NE    night
+2026-09-01  01:45:24 10 N     01:48:13 25 NE    01:51:02 10 ESE   daylight
+2026-09-01  03:23:43 10 WSW   03:24:46 11 SW    03:25:50 10 SW    daylight
+2026-09-01  15:03:51 10 S     15:06:52 31 SE    15:09:53 10 ENE   night
+2026-09-02  00:59:16 10 NNE   01:00:46 12 NE    01:02:16 10 ENE   daylight
+2026-09-02  02:34:43 10 WNW   02:37:27 24 SW    02:40:12 10 S     daylight
+2026-09-02  14:17:34 10 SSE   14:19:33 15 SE    14:21:31 10 E     visible
+2026-09-02  15:53:40 10 W     15:56:09 19 NW    15:58:38 10 N     night
+2026-09-03  01:46:51 10 NW    01:50:07 55 SW    01:53:24 10 SSE   daylight
+2026-09-03  15:05:33 10 SW    15:08:43 41 NW    15:11:54 10 NNE   visible
+2026-09-04  00:59:27 10 NNW   01:02:44 58 NE    01:06:02 10 SE    daylight
+2026-09-04  14:17:59 10 SSW   14:21:20 80 SE    14:24:40 10 NE    visible
+2026-09-05  00:12:29 10 N     00:15:19 25 NE    00:18:08 10 ESE   visible
+2026-09-05  01:50:55 10 WSW   01:51:52 11 SW    01:52:49 10 SW    daylight
+2026-09-05  13:30:54 10 S     13:33:57 32 SE    13:36:58 10 ENE   visible
+2026-09-05  23:26:17 10 NNE   23:27:49 13 NE    23:29:21 10 ENE   visible
+2026-09-06  01:01:48 10 WNW   01:04:30 23 SW    01:07:14 10 S     daylight
+2026-09-06  12:44:33 10 SSE   12:46:34 15 SE    12:48:35 10 E     daylight
+2026-09-06  14:20:42 10 W     14:23:11 19 NW    14:25:39 10 N     visible
+2026-09-07  00:13:52 10 NW    00:17:07 54 SW    00:20:23 10 SSE   visible
+2026-09-07  13:32:30 10 SW    13:35:42 40 NW    13:38:52 10 NNE   visible
+2026-09-07  23:26:25 10 NNW   23:29:41 59 NE    23:32:59 10 SE    visible
+2026-09-08  12:44:54 10 SSW   12:48:15 81 SE    12:51:36 10 NE    daylight
+2026-09-08  22:39:24 10 N     22:42:13 25 NE    22:45:03 10 ESE   visible
+#
+# --- Heavens-Above "ISS - Visible Passes", same site and period ------------
+#
+# Retrieved from the same session, one click away (the "visible only" radio).
+# Note that these start times are when the pass becomes *visible*, not AOS:
+# on 8 Sep the pass acquires at 22:39:24 and emerges from the Earth's shadow
+# at 22:43:42.
+#
+# Columns: VISIBLE  date  visible_start  magnitude
+VISIBLE 2026-09-04 14:17:59 -3.5
+VISIBLE 2026-09-05 00:12:29 -1.3
+VISIBLE 2026-09-05 13:30:54 -3.0
+VISIBLE 2026-09-05 23:26:17 -0.6
+VISIBLE 2026-09-06 14:20:42 -1.0
+VISIBLE 2026-09-07 00:13:52 -3.6
+VISIBLE 2026-09-07 13:32:30 -2.3
+VISIBLE 2026-09-07 23:27:15 -3.3
+VISIBLE 2026-09-08 22:43:42 -1.0

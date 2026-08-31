@@ -1,0 +1,30 @@
+# Ground station definitions.
+#
+# Copy to stations.toml and put the club's real coordinates in. Everything
+# else -- the pass tables, the validation scripts, the link budget -- reads
+# the station from here, so this is the only file that needs to change.
+#
+# Get the coordinates from a phone's GPS averaged over a few minutes, or from
+# a map. Ten metres of position error is irrelevant to a pass prediction;
+# ten metres of *altitude* error is even more irrelevant. Do not agonise.
+
+[[station]]
+name       = "Club roof (PLACEHOLDER -- replace me)"
+latitude   = 12.9716          # degrees, north positive
+longitude  = 77.5946          # degrees, east positive
+altitude_m = 920              # above the WGS84 ellipsoid
+
+# Either a fixed minimum elevation...
+min_elevation = 10.0
+
+# ...or, better, a surveyed skyline. Stand at the antenna, walk the compass
+# round in 15 or 30 degree steps, and write down how high the obstruction is
+# in each direction. horizon_file wins over min_elevation if both are given.
+# horizon_file = "roofline.txt"
+
+[[station]]
+name       = "Chase car start"
+latitude   = 12.9716
+longitude  = 77.5946
+altitude_m = 900
+min_elevation = 1.0           # a balloon at 30 km is worth chasing to the horizon

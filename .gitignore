@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Machine-local: the TTL cache of catalogue fetches and the rate limiter's
+# on-disk timestamps. Committing these would ship one machine's throttle state
+# to everyone else's checkout.
+data/cache/
+
+# The plots under dev_plots/ ARE committed: the README refers to them, and the
+# divergence and link-margin figures are the artifacts the validation story
+# rests on. They regenerate from scripts/ if you would rather rebuild them.
