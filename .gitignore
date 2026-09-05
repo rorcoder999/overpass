@@ -12,3 +12,6 @@ data/cache/
 # The plots under dev_plots/ ARE committed: the README refers to them, and the
 # divergence and link-margin figures are the artifacts the validation story
 # rests on. They regenerate from scripts/ if you would rather rebuild them.
+
+# Local assistant working files
+.claude/

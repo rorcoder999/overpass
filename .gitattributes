@@ -1,13 +1,26 @@
-# Normalise source to LF in the repository; let checkouts use whatever the
-# platform prefers.
+# Normalise line endings: LF in the repository, native in the working tree.
 * text=auto eol=lf
 
-# The reference data is fixed-column and byte-exact. The TLE parser reads
-# columns 69 and the Vallado expected-output file is compared literally, so
-# these must not be touched by end-of-line normalisation.
-tests/fixtures/*.tle    -text
-tests/fixtures/*.TLE    -text
-tests/fixtures/*.out    -text
-validation/*.txt        -text
-
-*.png binary
+# Never touch these.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary
+*.tar  binary
+*.tgz  binary
+*.gz   binary
+*.apk  binary
+*.jar  binary
+*.woff binary
+*.woff2 binary
+*.ttf  binary
+*.otf  binary
+*.bin  binary
+*.elf  binary
+*.hex  binary
+*.step binary
+*.stl  binary
